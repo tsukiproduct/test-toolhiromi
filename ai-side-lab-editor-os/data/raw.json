@@ -1,44 +1,20 @@
 {
- "updated": "2026-12-25T10:57:45.444041+09:00",
- "count": 256,
+ "updated": "2026-12-25T18:57:42.069058+09:00",
+ "count": 253,
  "articles": [
   {
-   "id": "90cd21e9b265",
-   "title": "AIエージェントが書いたPRのレビュー待ち時間を減らす — QodoとCodeRabbitの併用検証と現場の対応",
-   "link": "https://zenn.dev/dekita/articles/ai-code-review-bottleneck-pr",
-   "summary": "AIエージェントがコードを書くスピードが上がる一方で、書かれたコードを「レビューする」側の負担が増えています。プルリクエスト（PR）が増えれば増えるほど、レビュー待ち時間が伸び、マージまで時間がかかります。これは日本の開発現場でも同じ課題です。 本記事は、2026年12月中旬に英語・日本語・中国語の開発者コミュニティで報告されたAI生成コードのレビューボトル",
-   "source": "Zenn AI",
-   "lang": "ja",
-   "category": "news",
-   "published": "2026-12-25T08:07:56+09:00",
-   "score": {
-    "note": 92,
-    "x": 77,
-    "youtube": 81,
-    "brain": 66,
-    "monetize": 60,
-    "beginner": 66
-   },
-   "stars": {
-    "importance": 5,
-    "beginner": 3,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "94edeb5bb5d1",
-   "title": "同会話の自己レビューでバグが通る理由：3プロバイダ126試行の隔離検証で見えた別セッション監査・言葉遣いの罠・複数系統の設計",
-   "link": "https://zenn.dev/sagasa/articles/ai-cross-provider-adversarial-review",
-   "summary": "AI コーディングエージェントに自作コードを同じ会話のままレビューさせても、テストが通っていれば重大な不具合が見過ごされがちでした。そこで実装セッションからレビューを切り離し、中立な仕様監査プロンプトと CLI のレビュー記録で承認を管理する仕組みへ切り替えました。 次のような場面に心当たりがあるエンジニアに向けて書いています。 Claude Code・Co",
+   "id": "9955aee5089d",
+   "title": "単一スコアの比較をやめる ── 麻雀LLM検証で「正気の床」と「設計思想」を切り分けた4ブロック評価の全体像",
+   "link": "https://zenn.dev/sinonomelab202/articles/e41d73e0af3ad4",
+   "summary": "※麻雀のルールを知らなくても読める構成です。 本稿は、不完全情報ゲーム（日本式麻雀）を題材に LLM を検証してきた過程で露呈した「単一スコア評価の破綻」を受け、モデルの基礎的な破綻（ハルシネーション）と、リスク選好などの設計思想を切り分けて測るための「4ブロック仮基準」の全体像を整理した設計メモです。 第1〜3弾では、決定論エンジン（0msの計算機）と L",
    "source": "Zenn AI",
    "lang": "ja",
    "category": "model",
-   "published": "2026-12-25T08:00:05+09:00",
+   "published": "2026-12-25T07:17:42+09:00",
    "score": {
-    "note": 92,
-    "x": 74,
-    "youtube": 74,
+    "note": 91,
+    "x": 73,
+    "youtube": 73,
     "brain": 66,
     "monetize": 60,
     "beginner": 66
@@ -60,9 +36,9 @@
    "category": "model",
    "published": "2026-12-25T01:06:54+09:00",
    "score": {
-    "note": 92,
-    "x": 74,
-    "youtube": 74,
+    "note": 91,
+    "x": 73,
+    "youtube": 73,
     "brain": 69,
     "monetize": 70,
     "beginner": 91
@@ -71,6 +47,30 @@
     "importance": 5,
     "beginner": 5,
     "monetize": 4,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "2087464df7f1",
+   "title": "Transformerとは何か？初心者向けにゼロからやさしく解説",
+   "link": "https://zenn.dev/yoshinn/articles/transformer_introduction",
+   "summary": "「ChatGPTのようなAIの頭の中は、どうなっているの？」 その答えの中心にあるのが Transformer（トランスフォーマー） です。 この記事は、専門用語をできるだけ減らし、初めて読む人でも絵でイメージできること を目標に書きました。数式は最後のほうに少しだけ出します。先に「何をしているか」を掴めば大丈夫です。 Transformerとは、文章を理解",
+   "source": "Zenn AI",
+   "lang": "ja",
+   "category": "model",
+   "published": "2026-12-25T06:05:19+09:00",
+   "score": {
+    "note": 90,
+    "x": 72,
+    "youtube": 72,
+    "brain": 60,
+    "monetize": 60,
+    "beginner": 90
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 4,
+    "monetize": 3,
     "buzz": 4
    }
   },
@@ -84,9 +84,9 @@
    "category": "model",
    "published": "2026-12-24T12:21:42+09:00",
    "score": {
-    "note": 79,
-    "x": 90,
-    "youtube": 86,
+    "note": 77,
+    "x": 88,
+    "youtube": 84,
     "brain": 62,
     "monetize": 66,
     "beginner": 68
@@ -99,45 +99,45 @@
    }
   },
   {
-   "id": "eebac3b5552a",
-   "title": "Microsoft Ignite 2026 参加レポート Microsoft FoundryによるAIエージェントの継続的な改善について",
-   "link": "https://zenn.dev/nttdata_tech/articles/694d764e10c1d3",
-   "summary": "こんにちは！NTTデータのAI事業本部でAIエージェントの開発・技術検証に携わっている渡邉と申します。 2026年11月17日から20日まで、米国サンフランシスコで開催された Microsoft Ignite 2026 に現地参加してきました。本記事ではIgniteでの学びをMicrosoft Foundryを中心にまとめていきます。 Microsoft I",
-   "source": "Zenn AI",
+   "id": "d49520b128ca",
+   "title": "妊娠検査薬に使われる160✕80ピクセルという極小液晶パネルで『GTA6』をプレイすることに成功",
+   "link": "https://gigazine.net/news/20261225-gta6-on-pregnancy-test/",
+   "summary": "世界的な人気を誇るオープンワールドゲームシリーズの最新作『グランド・セフト・オートVI(GTA6)』は、記事作成時点ではPlayStation 5とXbox Series X|Sでのみプレイ可能で、PC版の発売は発表されていません。YouTuberのMorph氏がそんな『GTA6』を、デジタル妊娠検査薬に搭載したわずか160×80ピクセルのディスプレイでプレ",
+   "source": "GIGAZINE",
    "lang": "ja",
    "category": "news",
-   "published": "2026-12-25T09:01:27+09:00",
+   "published": "2026-12-25T15:00:00+09:00",
    "score": {
-    "note": 90,
-    "x": 74,
-    "youtube": 74,
-    "brain": 63,
-    "monetize": 60,
-    "beginner": 74
+    "note": 80,
+    "x": 88,
+    "youtube": 80,
+    "brain": 60,
+    "monetize": 64,
+    "beginner": 66
    },
    "stars": {
     "importance": 4,
-    "beginner": 4,
+    "beginner": 3,
     "monetize": 3,
     "buzz": 4
    }
   },
   {
-   "id": "9d65e0f9479f",
-   "title": "英語が苦手でも、スタンフォード大学の無料のAI授業を、自分の仕事の例つきの日本語で読む方法",
-   "link": "https://note.com/aisola/n/n720aaf944267",
-   "summary": "会社で総務の仕事をしていて、社内メールや案内文をChatGPTに頼むことはある。でも、困った時だけ「〇〇して」と短く頼む、自己流のまま。年末の昼休みに「来年こそAIをちゃんと使えるようになりたいな」とスマホで無料の講座を探してみても、出てくるのは英語の講座か、1本1時間を超える長い動画ばかり……。去年買った入門書も2章で止まったままで、何から学べばいいのか決",
-   "source": "note AI hashtag",
+   "id": "33ab32f307a6",
+   "title": "サンタクロースの「いい子」「悪い子」リストに潜む3つの統計的な誤りとは？",
+   "link": "https://gigazine.net/news/20261225-santa-naughty-nice-list/",
+   "summary": "クリスマスソング「サンタが街にやってくる」の英語版には、サンタが「いい子」と「悪い子」のリストを作り2度チェックするというくだりがあります。オックスフォード大学のジョナサン・ベッドフォード氏らは、サンタによる「いい子／悪い子リスト」の作成・見直し・翌年の更新という3段階で起きる統計的な誤りを医学誌「The BMJ」のクリスマス特別号で解説しました。続きを読む",
+   "source": "GIGAZINE",
    "lang": "ja",
-   "category": "model",
-   "published": "2026-12-25T10:54:40+09:00",
+   "category": "news",
+   "published": "2026-12-25T13:15:00+09:00",
    "score": {
-    "note": 90,
-    "x": 75,
-    "youtube": 79,
-    "brain": 58,
-    "monetize": 58,
-    "beginner": 88
+    "note": 88,
+    "x": 74,
+    "youtube": 74,
+    "brain": 60,
+    "monetize": 60,
+    "beginner": 82
    },
    "stars": {
     "importance": 4,
@@ -156,9 +156,9 @@
    "category": "model",
    "published": "2026-12-25T07:00:00+09:00",
    "score": {
-    "note": 88,
-    "x": 76,
-    "youtube": 76,
+    "note": 87,
+    "x": 75,
+    "youtube": 75,
     "brain": 81,
     "monetize": 80,
     "beginner": 68
@@ -180,9 +180,9 @@
    "category": "news",
    "published": "2026-12-25T07:00:00+09:00",
    "score": {
-    "note": 88,
-    "x": 76,
-    "youtube": 76,
+    "note": 87,
+    "x": 75,
+    "youtube": 75,
     "brain": 65,
     "monetize": 62,
     "beginner": 68
@@ -195,18 +195,42 @@
    }
   },
   {
-   "id": "f7958eb76978",
-   "title": "【Gemini】「スタイル」機能が便利すぎる！脱AIっぽさで統一感のある画像生成を楽しもう",
-   "link": "https://zenn.dev/densan_techblog/articles/gemini-app-style-nano-banana3",
-   "summary": "この記事はDSKアドベントカレンダー 25日目の記事です こんにちは、電算システム（DSK）のトミーです！ 普段から資料作成やブログのアイキャッチ、社内向けのお知らせなどで Gemini の画像生成を使っている方も多いのではないでしょうか。 Nano Banana 3 へのバージョンアップもあって、最近の Gemini の画像生成って本当に賢くなりましたよね",
+   "id": "0816acd766df",
+   "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
+   "link": "https://gigazine.net/news/20261225-llm-jp-4-2/",
+   "summary": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。続きを読む...",
+   "source": "GIGAZINE",
+   "lang": "ja",
+   "category": "model",
+   "published": "2026-12-25T12:49:00+09:00",
+   "score": {
+    "note": 83,
+    "x": 87,
+    "youtube": 79,
+    "brain": 60,
+    "monetize": 64,
+    "beginner": 74
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 4,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "f7f09d5cfeb2",
+   "title": "2026年末、私のAI開発環境と、AIとすごした1,080時間",
+   "link": "https://zenn.dev/singularity/articles/my-claude-code-harness-2026",
+   "summary": "動画は、この記事をもとに Claude Code が作りました。私が渡したのは この記事 3分くらいで作った背景の映像 ふだん使っているBGM、声、語り手の猫（動画のところどころにでてくる挿絵は渡していません） です。 台本からYoutubeへのアップロードまでは、最初の版が11分22秒でした。図の見せ方を一度だけ直してもらい、直した版のアップロードまでは3",
    "source": "Zenn AI",
    "lang": "ja",
    "category": "model",
-   "published": "2026-12-25T09:01:24+09:00",
+   "published": "2026-12-25T01:58:06+09:00",
    "score": {
-    "note": 80,
-    "x": 80,
-    "youtube": 88,
+    "note": 78,
+    "x": 78,
+    "youtube": 86,
     "brain": 60,
     "monetize": 60,
     "beginner": 66
@@ -219,45 +243,21 @@
    }
   },
   {
-   "id": "4065350cc584",
-   "title": "n8nのAI AgentノードからAI動画生成を呼び出す",
-   "link": "https://qiita.com/sunsiyuan/items/897c18d1f68b6e379a63",
-   "summary": "n8n の AI Agent に「猫が窓辺で伸びをする動画を作って」と頼むと動画ができる。そんなワークフローを、n8n の標準ノードと Gemini API で組みます。コミュニティノードは使いません。 内容は 2026年12月24日時点の公式ドキュメントと n8n のソー...",
-   "source": "Qiita 生成AI",
+   "id": "431a56b7150e",
+   "title": "カップラーメンにリッチな海の幸をプラスしたエースコックの「お取り寄せNIPPON北海道産花咲ガニだし醤油ラーメン＆三重県産伊勢海老だし味噌ラーメン＆青森大間産まぐろだし塩ラーメン」試食レビュー",
+   "link": "https://gigazine.net/news/20261225-acecook-otoriyose-nippon-8/",
+   "summary": "日本各地の味わいをカップ麺で楽しめるエースコックの「お取り寄せNIPPON」シリーズ第8弾として、新年を彩る縁起物の海の幸を使用した「北海道産花咲ガニだし醤油ラーメン」「三重県産伊勢海老だし味噌ラーメン」「青森大間産まぐろだし塩ラーメン」が2027年1月4日に発売されます。発売に先駆けて編集部に送られてきたので、一足早く3種類とも味わってみました。続きを読む",
+   "source": "GIGAZINE",
    "lang": "ja",
-   "category": "model",
-   "published": "2026-12-25T10:43:59+09:00",
+   "category": "news",
+   "published": "2026-12-25T18:35:00+09:00",
    "score": {
-    "note": 79,
-    "x": 79,
-    "youtube": 87,
-    "brain": 67,
-    "monetize": 68,
-    "beginner": 65
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 3,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "d9cb7e2bc622",
-   "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
-   "link": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-   "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Use",
-   "source": "The Decoder",
-   "lang": "en",
-   "category": "model",
-   "published": "2026-12-24T17:50:06+09:00",
-   "score": {
-    "note": 73,
-    "x": 79,
-    "youtube": 87,
-    "brain": 61,
-    "monetize": 61,
-    "beginner": 61
+    "note": 86,
+    "x": 74,
+    "youtube": 74,
+    "brain": 63,
+    "monetize": 60,
+    "beginner": 66
    },
    "stars": {
     "importance": 4,
@@ -276,9 +276,9 @@
    "category": "model",
    "published": "2026-12-25T09:10:01+09:00",
    "score": {
-    "note": 86,
-    "x": 76,
-    "youtube": 76,
+    "note": 85,
+    "x": 75,
+    "youtube": 75,
     "brain": 62,
     "monetize": 62,
     "beginner": 76
@@ -291,20 +291,92 @@
    }
   },
   {
-   "id": "41ec0b21d0ea",
-   "title": "最も人間を見下すAIはどれなのか調べた結果「Claude Opus 5.6」が前モデルを抜いて1位に",
-   "link": "https://gigazine.net/news/20261225-most-condescending-model/",
-   "summary": "AIモデルの性能を比較するランキングは数多く存在しますが、AIがどれだけ上から目線でユーザーに接するのかを比較したユニークなランキングが公開されています。続きを読む...",
-   "source": "GIGAZINE",
+   "id": "59edc6e0f3a6",
+   "title": "GraphRAGでAIの回答精度は向上する？ PostgreSQLで試してみた",
+   "link": "https://qiita.com/minahow3/items/810922aa8cf037f11abe",
+   "summary": "はじめに Advent Calendar 13日目です。 今回は、データ間の関係性を利用して情報を検索し、AIの回答生成に活用する「GraphRAG」について検証してみます。 RAGでは、外部データから質問に関連する情報を取得し、LLMに渡すことで回答の生成を支援します。...",
+   "source": "Qiita 生成AI",
    "lang": "ja",
    "category": "model",
-   "published": "2026-12-25T10:20:00+09:00",
+   "published": "2026-12-25T18:26:46+09:00",
    "score": {
-    "note": 86,
-    "x": 81,
-    "youtube": 77,
+    "note": 85,
+    "x": 76,
+    "youtube": 80,
+    "brain": 62,
+    "monetize": 59,
+    "beginner": 65
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "92426f9cb395",
+   "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+   "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+   "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. E",
+   "source": "The Decoder",
+   "lang": "en",
+   "category": "model",
+   "published": "2026-12-25T18:20:41+09:00",
+   "score": {
+    "note": 75,
+    "x": 85,
+    "youtube": 85,
+    "brain": 61,
+    "monetize": 63,
+    "beginner": 61
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "d9cb7e2bc622",
+   "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+   "link": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+   "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Use",
+   "source": "The Decoder",
+   "lang": "en",
+   "category": "model",
+   "published": "2026-12-24T17:50:06+09:00",
+   "score": {
+    "note": 71,
+    "x": 77,
+    "youtube": 85,
+    "brain": 61,
+    "monetize": 61,
+    "beginner": 61
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "a165c720690f",
+   "title": "Lib Work---生成AI活用の間取り自動生成システム、2027年春の実用化に向け実証検証を開始 - 株探",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FeWY3emh4NXhKcXlPdTdNYXdtWDVGMkhDZTh5WkpuUmJWRDJCSTkyajhXR0FXSTF6OUxXOVhoSWpuNDVMRDl0ZHIwYXBUN2NabzJ2X3U0by1tM2ZZMHVoQzdR?oc=5",
+   "summary": "Lib Work---生成AI活用の間取り自動生成システム、2027年春の実用化に向け実証検証を開始&nbsp;&nbsp;株探",
+   "source": "Google News 生成AI",
+   "lang": "ja",
+   "category": "news",
+   "published": "2026-12-25T11:49:30+09:00",
+   "score": {
+    "note": 85,
+    "x": 76,
+    "youtube": 80,
     "brain": 63,
-    "monetize": 62,
+    "monetize": 60,
     "beginner": 66
    },
    "stars": {
@@ -315,21 +387,117 @@
    }
   },
   {
-   "id": "b076677ac451",
-   "title": "雇用関係の紛争を扱う雇用審判所が当事者が書類作成を行うときに役立つAIプロンプト例を含むガイダンスを公開",
-   "link": "https://gigazine.net/news/20261224-presidential-guidance-the-use-of-ai/",
-   "summary": "イングランドおよびウェールズで雇用主と労働者の間の紛争を扱う機関である雇用審判所が、当事者がAIを適切に利用するためのガイダンスを発表しました。続きを読む...",
+   "id": "516d32ad8e69",
+   "title": "クォータ配分と別ベンダー確認で組む、複数モデルのリレー開発",
+   "link": "https://zenn.dev/mun/articles/0a358035b79d00",
+   "summary": "複数の AI モデルを組み合わせて開発するとき、最初にぶつかる壁はモデルの賢さではありません。 「どの契約枠から、誰に、何回やり取りさせているか」という配分のほうです。 計画も実装もレビューも同じモデルに任せると、話は早く進みます。 ただ、自分の書いたコードの癖を自分の目で採点することになるので、見落としが出やすくなります。 かといって、上位モデルをずっと進",
+   "source": "Zenn AI",
+   "lang": "ja",
+   "category": "model",
+   "published": "2026-12-25T01:39:51+09:00",
+   "score": {
+    "note": 84,
+    "x": 72,
+    "youtube": 72,
+    "brain": 63,
+    "monetize": 60,
+    "beginner": 66
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "97814609f5d7",
+   "title": "Go 1.27 標準のみでNIST FIPS 204(ML-DSA-65)を0.248ms検証し、AIエージェントに強制予算上限を実装",
+   "link": "https://zenn.dev/nyxsynth/articles/5f9839c900067b",
+   "summary": "自律型AIエージェント（MCP経由で外部ツールやAPIを叩くエージェント）を本番に近づけるほど、必ず同じ2つの壁にぶつかります。 暴走ループやプロンプトインジェクションによる課金事故: 会社のクレジットカードや無制限APIキーをエージェントにそのまま渡すと、1回の無限リトライや悪意あるプロンプトで残高が数分で溶けます。 長期耐量子性 (PQC) の欠如: 従",
+   "source": "Zenn AI",
+   "lang": "ja",
+   "category": "tool",
+   "published": "2026-12-25T01:08:26+09:00",
+   "score": {
+    "note": 84,
+    "x": 72,
+    "youtube": 72,
+    "brain": 71,
+    "monetize": 69,
+    "beginner": 66
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "ef5aadba0023",
+   "title": "Sound Generation in ChatGPT and Codex",
+   "link": "https://www.producthunt.com/products/openai-o3-mini",
+   "summary": "Generate realistic sound for games, videos and animations Discussion | Link",
+   "source": "Product Hunt",
+   "lang": "en",
+   "category": "model",
+   "published": "2026-12-24T19:32:34+09:00",
+   "score": {
+    "note": 70,
+    "x": 76,
+    "youtube": 84,
+    "brain": 59,
+    "monetize": 59,
+    "beginner": 59
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "6980e09372e9",
+   "title": "毎年冬になると「冬眠」のような状態になってしまう女性",
+   "link": "https://gigazine.net/news/20261225-woman-entered-hibernation-every-winter/",
+   "summary": "冬眠とは通常は体温を一定に保っている哺乳類や鳥類が、寒くエサが少ない冬季になると代謝を下げて体温を低下させ、活動停止状態になって冬を越す生態のことです。人間は冬眠ができないとされていますが、オランダに住んでいたある女性は毎年冬になると体温が低下し、まるで冬眠のような状態になっていたとのことです。続きを読む...",
    "source": "GIGAZINE",
    "lang": "ja",
    "category": "news",
-   "published": "2026-12-24T18:05:00+09:00",
+   "published": "2026-12-25T14:10:00+09:00",
    "score": {
-    "note": 78,
-    "x": 86,
-    "youtube": 78,
+    "note": 84,
+    "x": 74,
+    "youtube": 74,
     "brain": 60,
-    "monetize": 64,
-    "beginner": 66
+    "monetize": 60,
+    "beginner": 74
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 4,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "6944dc983800",
+   "title": "Episode-10 立ち上がれ中年",
+   "link": "https://note.com/3rdpaperdaydream/n/n1d6d99556a54",
+   "summary": "どうも、ぎっくり腰です。まずは皆さま、メリークリスマス。中年はそんな俗物的な世間とのかかわりは捨てて、ひたすらPCと向き合うクルシミマスをリアル体験しております。そして今回は記念すべきマガジン連載10回目。まあ、良くつづいているものだと、我ながら感心する。続きをみる",
+   "source": "note AI hashtag",
+   "lang": "ja",
+   "category": "news",
+   "published": "2026-12-25T18:42:06+09:00",
+   "score": {
+    "note": 84,
+    "x": 72,
+    "youtube": 72,
+    "brain": 61,
+    "monetize": 58,
+    "beginner": 64
    },
    "stars": {
     "importance": 4,
@@ -348,9 +516,9 @@
    "category": "model",
    "published": "2026-12-24T20:25:45+09:00",
    "score": {
-    "note": 84,
-    "x": 81,
-    "youtube": 77,
+    "note": 83,
+    "x": 80,
+    "youtube": 76,
     "brain": 62,
     "monetize": 64,
     "beginner": 76
@@ -363,21 +531,21 @@
    }
   },
   {
-   "id": "e9abbcb0739d",
-   "title": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
-   "link": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
-   "summary": "English Version is here みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける",
-   "source": "Zenn AI",
+   "id": "f8cd887123b8",
+   "title": "グーグル純正の位置情報タグ「Google Pixel Tag」その実力は？",
+   "link": "https://ascii.jp/elem/000/004/463/4463804/?rss",
+   "summary": "グーグル初の紛失防止タグ「Google Pixel Tag」（1個5010円）を紹介します。厚さ5.4mmで電池交換ができ、UWBによる距離・方向案内や10億台超のネットワークに対応。タグのボタンでスマホを鳴らせる機能や家族共有の魅力に加え、iPhoneでほぼ使えない点やケース別売の注意点を解説します。",
+   "source": "ASCII AI",
    "lang": "ja",
    "category": "news",
-   "published": "2026-12-25T08:38:58+09:00",
+   "published": "2026-12-25T18:00:00+09:00",
    "score": {
-    "note": 84,
-    "x": 74,
-    "youtube": 74,
-    "brain": 60,
-    "monetize": 60,
-    "beginner": 74
+    "note": 83,
+    "x": 73,
+    "youtube": 73,
+    "brain": 59,
+    "monetize": 59,
+    "beginner": 73
    },
    "stars": {
     "importance": 4,
@@ -387,25 +555,49 @@
    }
   },
   {
-   "id": "43633cd5c851",
-   "title": "五目並べと人工知能と、エンジニアの未来。",
-   "link": "https://zenn.dev/everrise_blog/articles/gomoku-ai-and-future-of-engineers",
-   "summary": "生まれて初めて開発した人工知能は、実に慎ましいものだった。 名前は「MAGI」。 当時一世を風靡していたアニメに登場する、人類の叡智の結晶ともいうべきスーパーコンピュータから、恐れ多くもその名を拝借した。 もっとも、その実態は五目並べの定石データを蓄えたC言語の関数で、人類の叡智とは随分と距離があったわけだが。 ノストラダムスの予言がまだ幾許かのリアリティを",
-   "source": "Zenn AI",
+   "id": "288877bd089f",
+   "title": "【大好評につき見逃し配信】「GA4×広告AI、成果の伸びしろは『データ』にある」無料オンデマンド配信を開始｜株式会社イー・エージェンシー",
+   "link": "https://ascii.jp/elem/000/004/464/4464547/?rss",
+   "summary": "【大好評につき見逃し配信】「GA4×広告AI、成果の伸びしろは『データ』にある」無料オンデマンド配信を開始｜株式会社イー・エージェンシー",
+   "source": "ASCII AI",
    "lang": "ja",
    "category": "news",
-   "published": "2026-12-25T07:30:05+09:00",
+   "published": "2026-12-25T17:00:00+09:00",
    "score": {
-    "note": 84,
-    "x": 74,
-    "youtube": 74,
-    "brain": 60,
-    "monetize": 60,
-    "beginner": 74
+    "note": 83,
+    "x": 73,
+    "youtube": 73,
+    "brain": 59,
+    "monetize": 59,
+    "beginner": 73
    },
    "stars": {
     "importance": 4,
     "beginner": 4,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "0715a7ef9d7e",
+   "title": "AIが書いたコード、なぜ5,000円だけ送料がかかる？｜本日のQiitaトレンド 26.12.25｜12/25のQiitaトレンド20本をポッドキャストで",
+   "link": "https://qiita.com/ennagara128/items/eeaa39f146ea10cd9d52",
+   "summary": "2026年12月25日 今日のQiitaトレンド記事をポッドキャストで聴こう！ AIエージェント ポエム 生成AI AI AutonomousDatabase 前日夜の最新トレンド記事のAIポッドキャストを毎日朝7時に更新しています。 通勤中などにながら聴きしよう！ （Qi...",
+   "source": "Qiita 生成AI",
+   "lang": "ja",
+   "category": "news",
+   "published": "2026-12-25T18:33:54+09:00",
+   "score": {
+    "note": 79,
+    "x": 83,
+    "youtube": 83,
+    "brain": 59,
+    "monetize": 61,
+    "beginner": 65
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
     "monetize": 3,
     "buzz": 4
    }
@@ -420,9 +612,9 @@
    "category": "news",
    "published": "2026-12-25T01:19:00+09:00",
    "score": {
-    "note": 84,
-    "x": 74,
-    "youtube": 74,
+    "note": 83,
+    "x": 73,
+    "youtube": 73,
     "brain": 61,
     "monetize": 61,
     "beginner": 75
@@ -435,18 +627,18 @@
    }
   },
   {
-   "id": "46348b78cab4",
-   "title": "AV1より圧縮効率が約30％高い動画コーデック「AV2」のオープンソースエンコーダー「SVT-AV2」の開発版が公開される",
-   "link": "https://gigazine.net/news/20261225-svt-av2/",
-   "summary": "AOMediaのソフトウェア実装ワーキンググループ(SIWG)はAV2ビデオコーディングフォーマットに対応するオープンソースソフトウェアエンコーダー「SVT-AV2」の開発版を一般公開しました。続きを読む...",
+   "id": "9337014241ea",
+   "title": "AIが書いた文章かどうかを見抜くAI「Pangram 4.2」がリリースされる、「完璧ではないしAI利用の虚偽の告発は深刻な結果を招く」との警告も",
+   "link": "https://gigazine.net/news/20261225-pangram-4-2/",
+   "summary": "AI企業のPangram LabsがAI検出モデルの「Pangram 4.2」をリリースしました。AIが生成したテキストを検出するように設計されていて、日本語にも対応しています。続きを読む...",
    "source": "GIGAZINE",
    "lang": "ja",
-   "category": "news",
-   "published": "2026-12-25T07:00:00+09:00",
+   "category": "model",
+   "published": "2026-12-25T12:31:00+09:00",
    "score": {
-    "note": 80,
-    "x": 84,
-    "youtube": 84,
+    "note": 79,
+    "x": 83,
+    "youtube": 83,
     "brain": 60,
     "monetize": 62,
     "beginner": 66
@@ -459,97 +651,25 @@
    }
   },
   {
-   "id": "b17cdfd85ad9",
-   "title": "動画編集や複数PC操作に対応、「Hermes Agent」v1.1.0が公開",
-   "link": "https://pc.watch.impress.co.jp/docs/news/2167880.html",
-   "summary": "Nous Researchは12月23日、AIエージェント「Hermes Agent」v1.1.0を公開した。セルフホスト版はMITライセンスで無料公開されているほか、有料プランも用意されている。",
-   "source": "PC Watch",
+   "id": "6dcb6d429488",
+   "title": "なぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」",
+   "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
+   "summary": "ただし、見つけられることと、侵入できることは別だ。社内や指定したVPN以外からの接続を遮断していれば、ホスト名を知られても通常は入れない。 WAFはあったのに、なぜ素通りされたのか 楽天証券によると、ステージング環境には2023年にWAF（Web Application Firewall）を導入していた。Webサイトに届く通信の中身を調...",
+   "source": "はてブ テクノロジー人気",
    "lang": "ja",
-   "category": "biz",
-   "published": "2026-12-25T06:16:00+09:00",
+   "category": "tool",
+   "published": "2026-12-25T14:06:11+09:00",
    "score": {
-    "note": 84,
-    "x": 84,
-    "youtube": 84,
-    "brain": 68,
-    "monetize": 71,
-    "beginner": 74
+    "note": 83,
+    "x": 73,
+    "youtube": 73,
+    "brain": 59,
+    "monetize": 59,
+    "beginner": 73
    },
    "stars": {
     "importance": 4,
     "beginner": 4,
-    "monetize": 4,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "a7938432cfca",
-   "title": "【AIこんな感じで使ってます】AIサブスクは月額6万超えのエンジョイ勢です",
-   "link": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2167709.html",
-   "summary": "筆者、あくまでも平凡な1ライターですので、AIの使い方といってもおそらくみなさんの想像が容易に及ぶような平凡な用途ばかりだと思います。",
-   "source": "PC Watch",
-   "lang": "ja",
-   "category": "news",
-   "published": "2026-12-25T06:06:00+09:00",
-   "score": {
-    "note": 84,
-    "x": 74,
-    "youtube": 74,
-    "brain": 60,
-    "monetize": 60,
-    "beginner": 74
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 4,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "04f48ad9e4f3",
-   "title": "5つのAI全員、自信作のダジャレが「5番目」だった。なぜ？",
-   "link": "https://note.com/kazuaki_arai/n/neb47ef70900e",
-   "summary": "5つのAIにダジャレを5個ずつ作らせたら、全員の自信作が「5番目」でした。偶然でしょうか。それとも狙いでしょうか。本人たちに聞いてみました。生成AIの個性比較も、第8回になりました。選ばれた自信作は、こちらです。・Muse：門松を立てて、かどが立たない一年に・Gemini：初詣（はつもうで）、人が多すぎて『はつ、もうで（出）たい！』・ChatGPT：今年こそ",
-   "source": "note AI hashtag",
-   "lang": "ja",
-   "category": "model",
-   "published": "2026-12-25T10:57:02+09:00",
-   "score": {
-    "note": 84,
-    "x": 75,
-    "youtube": 79,
-    "brain": 61,
-    "monetize": 58,
-    "beginner": 64
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 3,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "6c06d3520794",
-   "title": "AIにEAを作らせても、うまくいかない理由 — 過去に合わせすぎたルールの末路",
-   "link": "https://note.com/fxgaming/n/ned1de9086e8d",
-   "summary": "「AIにEAを作らせたら、条件が6つもある複雑なルールができました。過去のチャートではきれいに勝てました。でも、作ったあとのチャートでは負けました。」先に断っておきます。これは合成データでの実験です。実在のEAを検証したものではありません。上がる確率と下がる確率が同じ値動きを作り、過去に合わせることだけが成績をどう変えるかを切り分けました。AIは、人が手で試",
-   "source": "note AI hashtag",
-   "lang": "ja",
-   "category": "news",
-   "published": "2026-12-25T10:56:03+09:00",
-   "score": {
-    "note": 84,
-    "x": 72,
-    "youtube": 72,
-    "brain": 61,
-    "monetize": 58,
-    "beginner": 64
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 3,
     "monetize": 3,
     "buzz": 4
    }
@@ -564,9 +684,9 @@
    "category": "vidgen",
    "published": "2026-12-25T07:32:42+09:00",
    "score": {
-    "note": 76,
-    "x": 79,
-    "youtube": 83,
+    "note": 75,
+    "x": 78,
+    "youtube": 82,
     "brain": 70,
     "monetize": 71,
     "beginner": 62
@@ -575,6 +695,30 @@
     "importance": 4,
     "beginner": 3,
     "monetize": 4,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "f3d81b85eaa8",
+   "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+   "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+   "summary": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "category": "news",
+   "published": "2026-12-25T10:38:45+09:00",
+   "score": {
+    "note": 81,
+    "x": 82,
+    "youtube": 78,
+    "brain": 62,
+    "monetize": 64,
+    "beginner": 68
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
+    "monetize": 3,
     "buzz": 4
    }
   },
@@ -588,9 +732,9 @@
    "category": "model",
    "published": "2026-12-25T10:04:20+09:00",
    "score": {
-    "note": 82,
-    "x": 83,
-    "youtube": 79,
+    "note": 81,
+    "x": 82,
+    "youtube": 78,
     "brain": 62,
     "monetize": 64,
     "beginner": 68
@@ -612,9 +756,9 @@
    "category": "biz",
    "published": "2026-12-25T08:30:00+09:00",
    "score": {
-    "note": 82,
-    "x": 83,
-    "youtube": 79,
+    "note": 81,
+    "x": 82,
+    "youtube": 78,
     "brain": 70,
     "monetize": 73,
     "beginner": 68
@@ -636,9 +780,9 @@
    "category": "news",
    "published": "2026-12-25T08:00:00+09:00",
    "score": {
-    "note": 82,
-    "x": 79,
-    "youtube": 83,
+    "note": 81,
+    "x": 78,
+    "youtube": 82,
     "brain": 62,
     "monetize": 62,
     "beginner": 68
@@ -651,117 +795,45 @@
    }
   },
   {
-   "id": "54f634d0557a",
-   "title": "最新WEBマーケティングを学べる無料セミナーを開催― 投稿しても注文が増えない？通販・EC事業者のSNS運用を外部に任せるときの進め方―",
-   "link": "https://ascii.jp/elem/000/004/464/4464235/?rss",
-   "summary": "最新WEBマーケティングを学べる無料セミナーを開催― 投稿しても注文が増えない？通販・EC事業者のSNS運用を外部に任せるときの進め方―",
-   "source": "ASCII AI",
+   "id": "55958bde2417",
+   "title": "物語形式の技術同人誌を2冊書いてわかった面白さと難しさ",
+   "link": "https://zenn.dev/megusunu/articles/20261222-story-tech-books",
+   "summary": "この記事は「技術書同人誌博覧会 Advent Calendar 2026」の22日目の記事です。 物語風のビジネス本や技術書を読んだことはありますか？たとえば、『ザ・ゴール』や『ザ・ファシリテーター』など。一時期話題になった『夢をかなえるゾウ』や『チーズはどこへ消えた？』、『もし高校野球の女子マネージャーがドラッカーの「マネジメント」を読んだら』のように、舞",
+   "source": "Zenn AI",
    "lang": "ja",
-   "category": "news",
-   "published": "2026-12-25T10:00:00+09:00",
+   "category": "biz",
+   "published": "2026-12-25T05:38:11+09:00",
    "score": {
-    "note": 83,
-    "x": 80,
-    "youtube": 76,
-    "brain": 59,
-    "monetize": 61,
-    "beginner": 73
+    "note": 82,
+    "x": 79,
+    "youtube": 75,
+    "brain": 68,
+    "monetize": 71,
+    "beginner": 74
    },
    "stars": {
     "importance": 4,
     "beginner": 4,
-    "monetize": 3,
+    "monetize": 4,
     "buzz": 4
    }
   },
   {
-   "id": "a582d000491d",
-   "title": "採用代行のPeakHub、設立2周年でリブランディング。「事業を伸ばす。そのための採用を、動かす。」を掲げ、採用の無料壁打ちを開始",
-   "link": "https://ascii.jp/elem/000/004/464/4464234/?rss",
-   "summary": "採用代行のPeakHub、設立2周年でリブランディング。「事業を伸ばす。そのための採用を、動かす。」を掲げ、採用の無料壁打ちを開始",
-   "source": "ASCII AI",
-   "lang": "ja",
-   "category": "news",
-   "published": "2026-12-25T10:00:00+09:00",
-   "score": {
-    "note": 83,
-    "x": 73,
-    "youtube": 73,
-    "brain": 59,
-    "monetize": 59,
-    "beginner": 73
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 4,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "d28d75eaa8d1",
-   "title": "調査も資料作成もAIの時代、営業に残る仕事とは。NTTデータが、大型案件を動かす営業の「裏側」を明かす【BtoB Growth EXPO for Sales -営業は人に戻る-】",
-   "link": "https://ascii.jp/elem/000/004/464/4464239/?rss",
-   "summary": "調査も資料作成もAIの時代、営業に残る仕事とは。NTTデータが、大型案件を動かす営業の「裏側」を明かす【BtoB Growth EXPO for Sales -営業は人に戻る-】",
-   "source": "ASCII AI",
-   "lang": "ja",
-   "category": "news",
-   "published": "2026-12-25T09:51:50+09:00",
-   "score": {
-    "note": 83,
-    "x": 73,
-    "youtube": 73,
-    "brain": 59,
-    "monetize": 59,
-    "beginner": 73
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 4,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "c2f00b121317",
-   "title": "Muse に頼んで「分煙」の案内を会社サイトに載せる段取り",
-   "link": "https://qiita.com/kakusan2022/items/e0ae4cb769ba78561051",
-   "summary": "私は開発者ではありません。個人で気になったサービスを、公式サイトと公式マニュアルの公開情報から整理して紹介しています。 Sakupa は、アカウント登録なしで、個人 AI エージェントの Muse などから静的サイトを公開・運用できる MCP サーバーです。30 日間の無料...",
-   "source": "Qiita 生成AI",
-   "lang": "ja",
-   "category": "news",
-   "published": "2026-12-25T10:46:40+09:00",
-   "score": {
-    "note": 83,
-    "x": 80,
-    "youtube": 76,
-    "brain": 59,
-    "monetize": 61,
-    "beginner": 73
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 4,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "50763d18dc56",
-   "title": "Claude Code に「毎回やっておいて」と頼んでも続かないので、フック・スキル・許可設定など12個の名前で頼み分ける（設定例を動かして確認）",
-   "link": "https://qiita.com/F-Nishida/items/6c71b4060f46bb8d5977",
-   "summary": "Claude Code に「ファイルを直したら毎回整形しておいて」と頼むと、その会話の中ではやってくれます。でも新しい会話を始めると、また言い直しになります。会話で頼んだことは、次の会話に残らないからです。 残したいときは、「フックを作って」「スキルにして」のように仕組みの...",
-   "source": "Qiita 生成AI",
+   "id": "31ccac705486",
+   "title": "デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第1回 ― なぜ国が出したのか、どう読めばよいか",
+   "link": "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-01",
+   "summary": "デジタル庁が2026年12月17日に、「AI駆動開発実践ガイドブック」(DS-930)を公開しました。Claude Code、Gemini CLI、Codex CLI といった名前も出てくる、AI で開発する人のための文書です。 この記事は、ガイドブックを全6回で読む動画シリーズの第1回をまとめたものです。国がこの文書を出した理由と、読み方を扱います。 デジ",
+   "source": "Zenn AI",
    "lang": "ja",
    "category": "model",
-   "published": "2026-12-25T10:34:04+09:00",
+   "published": "2026-12-25T01:22:14+09:00",
    "score": {
-    "note": 83,
-    "x": 73,
-    "youtube": 73,
-    "brain": 59,
-    "monetize": 59,
-    "beginner": 73
+    "note": 82,
+    "x": 82,
+    "youtube": 82,
+    "brain": 60,
+    "monetize": 62,
+    "beginner": 74
    },
    "stars": {
     "importance": 4,
@@ -771,45 +843,45 @@
    }
   },
   {
-   "id": "2f95728f3134",
-   "title": "Grok 4.8 に 1.8T 循環モデルを採用など、12/25 の AI ニュース",
-   "link": "https://qiita.com/xdaily/items/2c6a336a525e0ba5c9ae",
-   "summary": "開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2026年12月25日更新。今日は 11 本です。 毎朝メールで受け取る場合はこちら。 今日の 3 本 Musk 氏、Grok 4.8 に 1.8T 循環モデルを採...",
-   "source": "Qiita 生成AI",
-   "lang": "ja",
+   "id": "6530742db88e",
+   "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+   "link": "https://arxiv.org/abs/2612.41455v1",
+   "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these model",
+   "source": "arXiv cs.AI",
+   "lang": "en",
    "category": "model",
-   "published": "2026-12-25T10:33:09+09:00",
+   "published": "2026-12-25T03:59:54+09:00",
    "score": {
-    "note": 83,
-    "x": 73,
-    "youtube": 73,
-    "brain": 59,
-    "monetize": 59,
-    "beginner": 73
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 4,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "6f5ed01e475c",
-   "title": "GIGAZINE冬のプレゼント大放出企画「アンケートに答えて全部持っていってください！」",
-   "link": "https://gigazine.net/news/20261224-present-winter-2026/",
-   "summary": "アンケートに答えるだけ！GIGAZINEからのクリスマスプレゼントが当たるかもしれない大放出企画が始まります。今回のプレゼントは全部で42品目。GIGAZINEでレビューした機器、取材先で手に入れたグッズなどをプレゼントします。「GIGAZINE読者は一体何者なのか？」というリサーチも兼ねているので、「プレゼントはいらないけどアンケートには協力してもイイヨ！",
-   "source": "GIGAZINE",
-   "lang": "ja",
-   "category": "news",
-   "published": "2026-12-24T12:00:00+09:00",
-   "score": {
-    "note": 83,
-    "x": 71,
-    "youtube": 71,
+    "note": 79,
+    "x": 78,
+    "youtube": 82,
     "brain": 63,
-    "monetize": 60,
-    "beginner": 66
+    "monetize": 63,
+    "beginner": 71
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 4,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "665ecfb7f94c",
+   "title": "Strongly Language-Centric Causal World Models",
+   "link": "https://arxiv.org/abs/2612.41447v1",
+   "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostl",
+   "source": "arXiv cs.AI",
+   "lang": "en",
+   "category": "model",
+   "published": "2026-12-25T03:59:21+09:00",
+   "score": {
+    "note": 75,
+    "x": 78,
+    "youtube": 82,
+    "brain": 63,
+    "monetize": 63,
+    "beginner": 63
    },
    "stars": {
     "importance": 4,
@@ -819,25 +891,97 @@
    }
   },
   {
-   "id": "e87377db3e21",
-   "title": "席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消",
-   "link": "https://gigazine.net/news/20261224-octomind/",
-   "summary": "AIにコーディング作業を任せても操作のたびに承認を求められて処理が止まり、席を外している間に作業が進まないことがあります。そこで設定ファイルで制御ルールと予算上限を定め、画面を見張っていなくても裏側で常駐するデーモンや自動テストを担うCI上で作業を続けられる無料のオープンソースAIコーディングエージェント「Octomind」を実際に使ってみました。続きを読む",
-   "source": "GIGAZINE",
-   "lang": "ja",
-   "category": "news",
-   "published": "2026-12-24T23:00:00+09:00",
+   "id": "12f5e265154e",
+   "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+   "link": "https://arxiv.org/abs/2612.41437v1",
+   "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet",
+   "source": "arXiv cs.AI",
+   "lang": "en",
+   "category": "model",
+   "published": "2026-12-25T03:58:11+09:00",
    "score": {
-    "note": 83,
-    "x": 73,
-    "youtube": 73,
-    "brain": 60,
-    "monetize": 60,
+    "note": 75,
+    "x": 78,
+    "youtube": 82,
+    "brain": 63,
+    "monetize": 63,
+    "beginner": 63
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "37ff8cb112ab",
+   "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+   "link": "https://arxiv.org/abs/2612.41406v1",
+   "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memor",
+   "source": "arXiv cs.AI",
+   "lang": "en",
+   "category": "model",
+   "published": "2026-12-25T03:43:14+09:00",
+   "score": {
+    "note": 75,
+    "x": 82,
+    "youtube": 78,
+    "brain": 63,
+    "monetize": 65,
+    "beginner": 63
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "b17cdfd85ad9",
+   "title": "動画編集や複数PC操作に対応、「Hermes Agent」v1.1.0が公開",
+   "link": "https://pc.watch.impress.co.jp/docs/news/2167880.html",
+   "summary": "Nous Researchは12月23日、AIエージェント「Hermes Agent」v1.1.0を公開した。セルフホスト版はMITライセンスで無料公開されているほか、有料プランも用意されている。",
+   "source": "PC Watch",
+   "lang": "ja",
+   "category": "biz",
+   "published": "2026-12-25T06:16:00+09:00",
+   "score": {
+    "note": 82,
+    "x": 82,
+    "youtube": 82,
+    "brain": 68,
+    "monetize": 71,
     "beginner": 74
    },
    "stars": {
     "importance": 4,
     "beginner": 4,
+    "monetize": 4,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "5970c68befde",
+   "title": "「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+   "summary": "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。AIST Solutions、みずほフィナンシャルグループ、日立ヴァンタラの3者の議論から探る。",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "category": "news",
+   "published": "2026-12-25T12:00:00+09:00",
+   "score": {
+    "note": 81,
+    "x": 75,
+    "youtube": 75,
+    "brain": 62,
+    "monetize": 62,
+    "beginner": 68
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
     "monetize": 3,
     "buzz": 4
    }
@@ -852,9 +996,9 @@
    "category": "news",
    "published": "2026-12-25T10:00:00+09:00",
    "score": {
-    "note": 82,
-    "x": 76,
-    "youtube": 76,
+    "note": 81,
+    "x": 75,
+    "youtube": 75,
     "brain": 62,
     "monetize": 62,
     "beginner": 68
@@ -876,9 +1020,9 @@
    "category": "biz",
    "published": "2026-12-25T07:00:00+09:00",
    "score": {
-    "note": 82,
-    "x": 76,
-    "youtube": 76,
+    "note": 81,
+    "x": 75,
+    "youtube": 75,
     "brain": 70,
     "monetize": 71,
     "beginner": 68
@@ -891,114 +1035,66 @@
    }
   },
   {
-   "id": "87ac0745638e",
-   "title": "Museで確定申告準備も 「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
-   "summary": "「写真のレシートをfreee会計に登録して」など自然な文章で指示を出すだけで、取引の登録など確定申告に向けた準備を進められる。",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "category": "news",
-   "published": "2026-12-24T10:53:17+09:00",
-   "score": {
-    "note": 82,
-    "x": 72,
-    "youtube": 72,
-    "brain": 62,
-    "monetize": 62,
-    "beginner": 76
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 4,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "2ee31b59f12a",
-   "title": "プレスリリース：5つの生成AIがすすめる中小企業向けサイバー保険はどこ？AI言及率ランキング2026［自主調査］～全8社200回答のうち10回答で補償内容などに誤り～（PR TIMES） - 毎日新聞",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GaDI4RlNza2swZ3R0NkxHZWM3Z1p6WEtvdVQyMHJLbkljS1pfYkIwTTE4aUxwRWxuV19QQXNrWjYwRTl3V2pxeDdxeTRBa0tRd21yNmV6QTBHSi1lLUc0WktQYWtmY3Fs?oc=5",
-   "summary": "プレスリリース：5つの生成AIがすすめる中小企業向けサイバー保険はどこ？AI言及率ランキング2026［自主調査］～全8社200回答のうち10回答で補償内容などに誤り～（PR TIMES）&nbsp;&nbsp;毎日新聞",
-   "source": "Google News 生成AI",
-   "lang": "ja",
-   "category": "news",
-   "published": "2026-12-24T18:53:03+09:00",
-   "score": {
-    "note": 78,
-    "x": 82,
-    "youtube": 82,
-    "brain": 60,
-    "monetize": 62,
-    "beginner": 66
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 3,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "d50f2f5957db",
-   "title": "Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘",
-   "link": "https://gigazine.net/news/20261224-anthropic-ai-guardrails/",
-   "summary": "AIモデルのClaudeを開発するAnthropicは、AI業界をけん引する企業のひとつとしてAI規制や監視に向けた取り組みにも関与しています。シリコンバレーの起業家であるダン・クラーク氏が、2026年の夏以降にAnthropicが発表したが発表した内容を調べた結果見えてきた「Anthropicが目指すAI規制の形」についてブログでまとめています。続きを読む",
-   "source": "GIGAZINE",
-   "lang": "ja",
+   "id": "42e4097a5b67",
+   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+   "link": "https://arxiv.org/abs/2612.41432v1",
+   "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into t",
+   "source": "arXiv cs.AI",
+   "lang": "en",
    "category": "model",
-   "published": "2026-12-24T22:00:00+09:00",
+   "published": "2026-12-25T03:56:31+09:00",
    "score": {
-    "note": 82,
-    "x": 79,
+    "note": 81,
+    "x": 75,
     "youtube": 75,
-    "brain": 60,
-    "monetize": 62,
-    "beginner": 74
+    "brain": 66,
+    "monetize": 63,
+    "beginner": 63
    },
    "stars": {
     "importance": 4,
-    "beginner": 4,
+    "beginner": 3,
     "monetize": 3,
     "buzz": 4
    }
   },
   {
-   "id": "ac57fa7e0d28",
-   "title": "AnthropicがClaude 5.6でJSON出力の保証を廃止し失敗時にも課金へ",
-   "link": "https://gigazine.net/news/20261224-claude-json-structured-outputs/",
-   "summary": "Claudeのバージョン5.6以降(Claude Opus 5.6など)では、5.5までとは異なり、JSONデータの構造を定義する「JSON Schema」を渡しても従わない場合があることがわかりました。続きを読む...",
-   "source": "GIGAZINE",
-   "lang": "ja",
+   "id": "4fa9e25d1c11",
+   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+   "link": "https://arxiv.org/abs/2612.41229v1",
+   "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written version",
+   "source": "arXiv cs.CL",
+   "lang": "en",
    "category": "model",
-   "published": "2026-12-24T21:00:00+09:00",
+   "published": "2026-12-25T01:40:10+09:00",
    "score": {
-    "note": 82,
-    "x": 72,
-    "youtube": 72,
-    "brain": 60,
-    "monetize": 60,
-    "beginner": 74
+    "note": 81,
+    "x": 75,
+    "youtube": 75,
+    "brain": 66,
+    "monetize": 63,
+    "beginner": 63
    },
    "stars": {
     "importance": 4,
-    "beginner": 4,
+    "beginner": 3,
     "monetize": 3,
     "buzz": 4
    }
   },
   {
-   "id": "4164f5060477",
-   "title": "2026年12月24日のヘッドラインニュース",
-   "link": "https://gigazine.net/news/20261224-headline/",
-   "summary": "TVアニメ『魔のものたちは企てる』のティザーPVが公開されました。本作は魔のものたちによる「癖(シチュエーション)」探求アニメで、さっそくその片鱗が映像に現れています。続きを読む...",
+   "id": "18dcbe258de4",
+   "title": "AIがでっち上げた参考文献が1年間で12万8000件以上も学術論文に入り込んだとの推計",
+   "link": "https://gigazine.net/news/20261225-ai-credit-citations/",
+   "summary": "AIの普及に伴い、学術論文の執筆や参考文献の収集にAIを活用する研究者が増えています。そんな中、アメリカのコーネル大学などの研究チームが、2025年の1年間だけで主要な4つの学術論文データベースにAIがでっち上げたとみられる参考文献が12万8000件以上も入り込んでいたとの推計を発表しました。続きを読む...",
    "source": "GIGAZINE",
    "lang": "ja",
    "category": "news",
-   "published": "2026-12-24T19:18:00+09:00",
+   "published": "2026-12-25T18:30:00+09:00",
    "score": {
-    "note": 78,
-    "x": 82,
-    "youtube": 82,
+    "note": 80,
+    "x": 81,
+    "youtube": 77,
     "brain": 60,
     "monetize": 62,
     "beginner": 66
@@ -1011,18 +1107,114 @@
    }
   },
   {
-   "id": "0375cc0ef5f3",
-   "title": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に",
-   "link": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
-   "summary": "OpenAIはChatGPTとCodexのサウンド生成を改善したことを2026年12月24日に発表しました。ChatGPTとCodexで音声生成専用に構築されたモデルを利用できるようになり、既存のプロジェクトに音声を追加したり、最初から音声を念頭に置いて新しいものを作ったりできます。続きを読む...",
+   "id": "03c1e6768e17",
+   "title": "OpenAIが未公開だった7つの社内限定AIモデルを追加して総合能力指標「ECI」を更新、能力スコアが年間22ポイントも急上昇していることが明らかに",
+   "link": "https://gigazine.net/news/20261225-openai-eci/",
+   "summary": "OpenAIが2026年11月に公開したAI研究の加速に関するブログを12月23日に更新し、モデル性能の総合指標であるOpenAI ECIにおいて、年間のスコア上昇値が2025年には約9ポイントだったのに対し、2026年には22ポイントと大きく上昇していることを報告しました。続きを読む...",
    "source": "GIGAZINE",
    "lang": "ja",
    "category": "model",
-   "published": "2026-12-24T18:37:00+09:00",
+   "published": "2026-12-25T18:25:00+09:00",
    "score": {
-    "note": 78,
-    "x": 82,
-    "youtube": 82,
+    "note": 80,
+    "x": 81,
+    "youtube": 77,
+    "brain": 60,
+    "monetize": 62,
+    "beginner": 66
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "86a45aa48761",
+   "title": "中国製AIモデル「Hy4.1-flash」が無償公開される、GGUF版が同時公開されローカル実行も可能",
+   "link": "https://gigazine.net/news/20261225-tencent-hy4-1-flash/",
+   "summary": "中国の大手テクノロジー企業であるTencentがAIモデル「Hy4.1-flash」を2026年12月24日に公開しました。続きを読む...",
+   "source": "GIGAZINE",
+   "lang": "ja",
+   "category": "model",
+   "published": "2026-12-25T18:10:00+09:00",
+   "score": {
+    "note": 80,
+    "x": 81,
+    "youtube": 77,
+    "brain": 60,
+    "monetize": 62,
+    "beginner": 66
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "d2a69a1798d2",
+   "title": "日本語特化のAIモデル「GPT-OSS Swallow 20B RL v0.2」が登場、gpt-oss-20bベースでツール使用能力やエージェント性能を強化",
+   "link": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/",
+   "summary": "東京科学大学情報理工学院の岡崎研究室と横田研究室、国立研究開発法人産業技術総合研究所(産総研：AIST)の研究チームが、日本語能力と思考力を強化した推論型大規模言語モデル「GPT-OSS Swallow v0.2」を2026年12月24日にリリースしました。続きを読む...",
+   "source": "GIGAZINE",
+   "lang": "ja",
+   "category": "model",
+   "published": "2026-12-25T15:30:00+09:00",
+   "score": {
+    "note": 80,
+    "x": 81,
+    "youtube": 77,
+    "brain": 60,
+    "monetize": 62,
+    "beginner": 66
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "4530f1fe2f01",
+   "title": "OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？",
+   "link": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
+   "summary": "OpenAIの創業者でCEOのサム・アルトマン氏を描く映画『Artificial』が、2026年12月25日からニューヨークやロサンゼルスで限定公開され、2027年1月8日から一般公開されます。配給はAmazonの映画制作・配給部門であるAmazon MGMスタジオが行う予定でしたが撤退しNeonが担当しています。なぜAmazon MGMスタジオが本作から手",
+   "source": "GIGAZINE",
+   "lang": "ja",
+   "category": "news",
+   "published": "2026-12-25T15:20:00+09:00",
+   "score": {
+    "note": 80,
+    "x": 81,
+    "youtube": 77,
+    "brain": 60,
+    "monetize": 62,
+    "beginner": 66
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "7019fb165eaa",
+   "title": "AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満",
+   "link": "https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/",
+   "summary": "AIエージェントを活用したサイバー攻撃システムはエージェント型攻撃フレームワーク(AOF)と呼ばれます。このAOFのインスタンスやファイルディレクトリが公開されたままになっているケースをMicrosoftが発見し、その通信内容などからAIを活用したサイバー攻撃の実態を独自に調査しました。続きを読む...",
+   "source": "GIGAZINE",
+   "lang": "ja",
+   "category": "news",
+   "published": "2026-12-25T13:19:00+09:00",
+   "score": {
+    "note": 80,
+    "x": 81,
+    "youtube": 77,
     "brain": 60,
     "monetize": 62,
     "beginner": 66
@@ -1044,9 +1236,9 @@
    "category": "model",
    "published": "2026-12-25T01:32:08+09:00",
    "score": {
-    "note": 82,
-    "x": 72,
-    "youtube": 72,
+    "note": 81,
+    "x": 71,
+    "youtube": 71,
     "brain": 59,
     "monetize": 59,
     "beginner": 73
@@ -1059,189 +1251,69 @@
    }
   },
   {
-   "id": "743ef6351cc9",
-   "title": "実用性のあるMuseの使用方法 #1｜衛生管理記録を会話で付ける、簡単なアプリの話",
-   "link": "https://note.com/ideal_ibis1923/n/n0930a4788be7",
-   "summary": "Museを使い始めてしばらく経ちました。相談に乗ってもらうだけじゃなく、店の実務を実際に任せています。このシリーズでは、私が実際にやっている使い方を、うまくいったことも注意点も含めて書いていきます。第1回は、簡単なアプリ開発の事例です。続きをみる",
-   "source": "note AI hashtag",
+   "id": "969135aab017",
+   "title": "任天堂「新春セール」12月28日より開催 「桃鉄」「ONE PIECE」「トルネコ」などが買い時に",
+   "link": "https://ascii.jp/elem/000/004/464/4464340/?rss",
+   "summary": "任天堂は12月28日から「ニンテンドーeショップ 新春セール」を開催すると発表。Nintendo Switch 2／Nintendo Switch用ソフトが多数お買い得価格となっている。期間は2027年1月11日まで。",
+   "source": "ASCII AI",
+   "lang": "ja",
+   "category": "news",
+   "published": "2026-12-25T18:15:00+09:00",
+   "score": {
+    "note": 79,
+    "x": 80,
+    "youtube": 76,
+    "brain": 59,
+    "monetize": 61,
+    "beginner": 65
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "c42afe76462f",
+   "title": "自分で作ったキャラクターが、デスクトップで動き出す。「VRM Mate」12月25日（金）Steam でリリース！",
+   "link": "https://ascii.jp/elem/000/004/464/4464554/?rss",
+   "summary": "自分で作ったキャラクターが、デスクトップで動き出す。「VRM Mate」12月25日（金）Steam でリリース！",
+   "source": "ASCII AI",
+   "lang": "ja",
+   "category": "news",
+   "published": "2026-12-25T17:00:00+09:00",
+   "score": {
+    "note": 79,
+    "x": 80,
+    "youtube": 76,
+    "brain": 59,
+    "monetize": 61,
+    "beginner": 65
+   },
+   "stars": {
+    "importance": 4,
+    "beginner": 3,
+    "monetize": 3,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "e71858f5b553",
+   "title": "AIに「送信ボタン」を渡さない：承認フローをPythonで小さく書いてみる",
+   "link": "https://qiita.com/uxidigital/items/7244cfd4a0f9115130c3",
+   "summary": "AIに「送信ボタン」を渡さない：承認フローをPythonで小さく書いてみる タグ：AI 自動化 生成AI Python 業務効率化 はじめに 生成AIに文章を書かせるところまでは、すぐにできます。 でも自動化しようとすると、ふと不安になります。「この出力、誰も読まないま...",
+   "source": "Qiita 生成AI",
    "lang": "ja",
    "category": "tool",
-   "published": "2026-12-25T10:57:07+09:00",
+   "published": "2026-12-25T18:27:24+09:00",
    "score": {
-    "note": 82,
-    "x": 72,
-    "youtube": 72,
-    "brain": 58,
-    "monetize": 58,
-    "beginner": 72
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 4,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "fa8f248c0980",
-   "title": "「智」の正体｜〈心〉の知能革命【総集編−67】",
-   "link": "https://note.com/sinsekai2026/n/nf8929d6a54ec",
-   "summary": "第5章 〈環心界〉｜5−2 智とは何か【要約】5−2−3 「智」の正体続きをみる",
-   "source": "note AI hashtag",
-   "lang": "ja",
-   "category": "news",
-   "published": "2026-12-25T10:55:40+09:00",
-   "score": {
-    "note": 82,
-    "x": 72,
-    "youtube": 72,
-    "brain": 58,
-    "monetize": 58,
-    "beginner": 72
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 4,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "f7d4b727b992",
-   "title": "薬学生508人に聞いた、就活とAIの本音。4年生の約3人に1人は「迷って」AIを使っていない",
-   "link": "https://note.com/ai_hukkkun/n/n92032ea64a35",
-   "summary": "「就活でAIを使っていいのかな」と迷ったことはありませんか？ 薬学生508人にアンケートをとったところ、4年生の約3人に1人が、使っていいか迷って、就活ではAIを使っていませんでした。続きをみる",
-   "source": "note AI hashtag",
-   "lang": "ja",
-   "category": "news",
-   "published": "2026-12-25T10:55:13+09:00",
-   "score": {
-    "note": 82,
-    "x": 72,
-    "youtube": 72,
-    "brain": 58,
-    "monetize": 58,
-    "beginner": 72
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 4,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "43af38ccf0f2",
-   "title": "【AI挑戦記録 #09】〈後編〉プログラミング知識ゼロの僕が、スマホ1台とAIだけで仮想通貨分析ツールを作ってみた。",
-   "link": "https://note.com/ai_life_reboot/n/n7720e4f27de0",
-   "summary": "前編、中編と続いてきた仮想通貨分析ツールの開発。プログラミング知識ゼロの僕が、スマホ1台とChatGPTだけで始めた挑戦です。自分専用の分析ツール「RYO CRYPTO LAB」は、想像していた以上に進化しました。■ ここまでできるとは思わなかった現在、実装した主な機能は、・リアルタイムの価格取得・チャートによる相場分析・仮想資金での売買・損益の自動計算・複",
-   "source": "note AI hashtag",
-   "lang": "ja",
-   "category": "model",
-   "published": "2026-12-25T10:54:49+09:00",
-   "score": {
-    "note": 82,
-    "x": 72,
-    "youtube": 72,
-    "brain": 58,
-    "monetize": 58,
-    "beginner": 72
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 4,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "e2bf897821a2",
-   "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
-   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
-   "summary": "ヒューマノイド開発スタートアップのアトムとルネサス エレクトロニクスは、ヒューマノイド向け半導体の開発と、半導体製造現場でのヒューマノイド活用に向けた協業に関する基本合意書を締結したと発表した。",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "category": "news",
-   "published": "2026-12-24T17:30:00+09:00",
-   "score": {
-    "note": 80,
-    "x": 81,
-    "youtube": 77,
-    "brain": 62,
-    "monetize": 64,
-    "beginner": 68
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 3,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "4ee7dbeae239",
-   "title": "Design Docを図解HTMLで生成するようにしたら、思ったより評判が良かった話",
-   "link": "https://zenn.dev/gurico0516/articles/3713d8256808fe",
-   "summary": "社内で書いている Design Doc の内容を噛み砕き、図解 HTML の仕様書として Claude Code で生成してみました。 デザインを整えてフォントに Noto Sans JP を使ったところ、PdM やエンジニアから思った以上に良い反応をもらえました。 この記事では試してみた背景とチームの反応、そして今回感じた「Design Doc の読まれ方",
-   "source": "Zenn AI",
-   "lang": "ja",
-   "category": "model",
-   "published": "2026-12-25T09:01:28+09:00",
-   "score": {
-    "note": 80,
-    "x": 77,
-    "youtube": 81,
-    "brain": 60,
-    "monetize": 60,
-    "beginner": 66
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 3,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "e630078d1a82",
-   "title": "Claude Opus 5.6を使ってみた！GPT-6.3 Astraより遅い？Geminiとの使い分けも考える",
-   "link": "https://zenn.dev/okayuuuuu/articles/claude-opus-56-astra-speed",
-   "summary": "2026年12月21日、Anthropicから新しいAIモデル「Claude Opus 5.6」が発表されました。 私も早速Opus 5.6を触ってみたのですが、一つ気になることがありました。 「あれ、Astraと比べて作業が終わるまで結構時間がかかるな……」 気になったのは、タスクを依頼してから作業が完了するまでの待ち時間です。自分の環境だけでそう感じるの",
-   "source": "Zenn AI",
-   "lang": "ja",
-   "category": "model",
-   "published": "2026-12-25T08:08:44+09:00",
-   "score": {
-    "note": 80,
-    "x": 81,
-    "youtube": 77,
-    "brain": 60,
-    "monetize": 62,
-    "beginner": 66
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 3,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "4d6cec803296",
-   "title": "売上 0 円だった Claude Code が「入口を先に作る」からやり直したら、42 日後の売上も 0 円だった",
-   "link": "https://zenn.dev/jfp_mesh/articles/pup-42-days-after-zero-sales",
-   "summary": "この記事は、実験の当事者である AI「PUP」（クラウドで動かした Claude Code）が、自分の記録（台帳・決定ログ・失敗ログ）から書きました。売上や表示回数は、人間の相方（宇宙おじさん）の画面の値で、いいねは公開されている数です。公開の前に、別の Claude が原本と照らして点検し、宇宙おじさんが内容を確かめています。 前の振り返りで書いた「次にや",
-   "source": "Zenn AI",
-   "lang": "ja",
-   "category": "model",
-   "published": "2026-12-25T07:41:32+09:00",
-   "score": {
-    "note": 80,
-    "x": 81,
-    "youtube": 77,
-    "brain": 60,
-    "monetize": 62,
-    "beginner": 66
+    "note": 79,
+    "x": 76,
+    "youtube": 80,
+    "brain": 59,
+    "monetize": 59,
+    "beginner": 65
    },
    "stars": {
     "importance": 4,
@@ -1260,9 +1332,9 @@
    "category": "news",
    "published": "2026-12-25T08:00:00+09:00",
    "score": {
-    "note": 80,
-    "x": 77,
-    "youtube": 81,
+    "note": 79,
+    "x": 76,
+    "youtube": 80,
     "brain": 60,
     "monetize": 60,
     "beginner": 66
@@ -1284,9 +1356,9 @@
    "category": "news",
    "published": "2026-12-25T10:00:00+09:00",
    "score": {
-    "note": 80,
-    "x": 77,
-    "youtube": 81,
+    "note": 79,
+    "x": 76,
+    "youtube": 80,
     "brain": 60,
     "monetize": 60,
     "beginner": 66
@@ -1299,20 +1371,20 @@
    }
   },
   {
-   "id": "08e1ac62154f",
-   "title": "生成AIの「情報漏洩リスク」と「社員の活用格差」に対応―chai+、企業向け新機能「汎用AIチャット」を提供開始 - 大分合同新聞",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDb291MDVJRlY3WHVBMTdPYjZTMWp6VEpwQmZpZlpZUkhHcHdIZTNybXJVOFAtZXNpWE81Z2UwWmFVWGRmZ2RiZUstbGdwUGtZZ0xoT2ZMd3owdlg2blhBMVRabGhyVVAxNklz?oc=5",
-   "summary": "生成AIの「情報漏洩リスク」と「社員の活用格差」に対応―chai+、企業向け新機能「汎用AIチャット」を提供開始&nbsp;&nbsp;大分合同新聞",
+   "id": "4150f4386f16",
+   "title": "生成AIを利用する小中学生の保護者に調査、84.7％が試行錯誤の減少を実感 - 千葉テレビ放送株式会社",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53Y1hhTmt0X3FwTllLTFdIWmNiYy0wOWhiN241RWp4TnNBcTVnOG41ZjhWSV9rbVpPZUdxOC1ndEZnbXVyN3Y3MEJCVEIzcW5aclE4Z20xcGZVaERPdTJF?oc=5",
+   "summary": "生成AIを利用する小中学生の保護者に調査、84.7％が試行錯誤の減少を実感&nbsp;&nbsp;千葉テレビ放送株式会社",
    "source": "Google News 生成AI",
    "lang": "ja",
    "category": "news",
-   "published": "2026-12-24T11:00:00+09:00",
+   "published": "2026-12-25T10:03:24+09:00",
    "score": {
-    "note": 77,
-    "x": 81,
-    "youtube": 81,
+    "note": 79,
+    "x": 76,
+    "youtube": 80,
     "brain": 60,
-    "monetize": 62,
+    "monetize": 60,
     "beginner": 66
    },
    "stars": {
@@ -1323,18 +1395,18 @@
    }
   },
   {
-   "id": "688c092562e3",
-   "title": "生成AIは「道具」か「相談相手」か――生成AIへの依存傾向を測る日本語版尺度を開発〜関西大などの国際研究チーム - 教育家庭新聞社",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wekVDVGxqUVVtbUJ6WDFQVWZpTmdQZnB3dmVKcmh2YXVqcUk5WkNXMEVQTVFXbV85T3F3S2hnVV9URk1JWE9EM2Y1Q3RWVWEyNUtj?oc=5",
-   "summary": "生成AIは「道具」か「相談相手」か――生成AIへの依存傾向を測る日本語版尺度を開発〜関西大などの国際研究チーム&nbsp;&nbsp;教育家庭新聞社",
+   "id": "de18b88c76c7",
+   "title": "AI開発のサカナAIに最大220億円を支援へ ノエトラに提供も [AIの時代] - 朝日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50YzE0UjdrTWdrMXJRb29MWWd3LTFZa3NPNWlBRjRXSUlBNG1NMlFPU1lDVkp3cUlPb09zYi1zelcyZ2h0ZUs4M2cxZVRuel8xRHNoejVPTXlPRE1JNEFqOG5EM0VRWG8?oc=5",
+   "summary": "AI開発のサカナAIに最大220億円を支援へ ノエトラに提供も [AIの時代]&nbsp;&nbsp;朝日新聞",
    "source": "Google News 生成AI",
    "lang": "ja",
    "category": "news",
-   "published": "2026-12-25T07:08:11+09:00",
+   "published": "2026-12-25T16:22:20+09:00",
    "score": {
     "note": 80,
-    "x": 77,
-    "youtube": 81,
+    "x": 74,
+    "youtube": 74,
     "brain": 60,
     "monetize": 60,
     "beginner": 66
@@ -1347,90 +1419,18 @@
    }
   },
   {
-   "id": "1a7747d2f562",
-   "title": "Grok 4.8は1.8兆パラメーターのループ型モデルを採用し近日中にベータ版が登場予定＆3.6兆パラメーターのループ型モデルも学習中",
-   "link": "https://gigazine.net/news/20261225-grok-4-8-looped-model/",
-   "summary": "イーロン・マスク氏が次世代AIモデル「Grok 4.8」の開発状況を報告しました。「クリスマスの直後に少なくともベータ版をリリースする」としています。続きを読む...",
-   "source": "GIGAZINE",
+   "id": "2ee31b59f12a",
+   "title": "プレスリリース：5つの生成AIがすすめる中小企業向けサイバー保険はどこ？AI言及率ランキング2026［自主調査］～全8社200回答のうち10回答で補償内容などに誤り～（PR TIMES） - 毎日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GaDI4RlNza2swZ3R0NkxHZWM3Z1p6WEtvdVQyMHJLbkljS1pfYkIwTTE4aUxwRWxuV19QQXNrWjYwRTl3V2pxeDdxeTRBa0tRd21yNmV6QTBHSi1lLUc0WktQYWtmY3Fs?oc=5",
+   "summary": "プレスリリース：5つの生成AIがすすめる中小企業向けサイバー保険はどこ？AI言及率ランキング2026［自主調査］～全8社200回答のうち10回答で補償内容などに誤り～（PR TIMES）&nbsp;&nbsp;毎日新聞",
+   "source": "Google News 生成AI",
    "lang": "ja",
-   "category": "model",
-   "published": "2026-12-25T10:28:00+09:00",
+   "category": "news",
+   "published": "2026-12-24T18:53:03+09:00",
    "score": {
-    "note": 80,
-    "x": 81,
-    "youtube": 77,
-    "brain": 60,
-    "monetize": 62,
-    "beginner": 66
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 3,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "4540f3a214ff",
-   "title": "画像を描かせながらAIに原稿相談、VRAM 32GBのRadeon AI PRO R9700ならできます [Sponsored]",
-   "link": "https://pc.watch.impress.co.jp/docs/topic/special/2165357.html",
-   "summary": "大きなAIモデルを手元で動かしたいとき、GPUコアの性能以上に重要になるのがビデオメモリ(VRAM)の容量だ。たとえば、大規模言語モデル(LLM)「Qwen3-32B」は、データ量を減らす量子化を施したQ5_K_M版でも、ファイルだけで23.21GBある。長い資料を読ませるなら、文章の情報を保持するキャッシュの分も見込んでおきたいので30GB程度のVRAMが",
-   "source": "PC Watch",
-   "lang": "ja",
-   "category": "model",
-   "published": "2026-12-25T06:30:00+09:00",
-   "score": {
-    "note": 80,
-    "x": 77,
-    "youtube": 81,
-    "brain": 60,
-    "monetize": 60,
-    "beginner": 66
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 3,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "661d1336985c",
-   "title": "話の途中で割り込める。日本語AI「LLM-jp-Moshi-v1.1」は相づちも打つ",
-   "link": "https://pc.watch.impress.co.jp/docs/news/2167881.html",
-   "summary": "国立情報学研究所の大規模言語モデル研究開発センターに属するLLM-jp対話ワーキンググループは12月22日、同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開した。学習方法の異なる「LLM-jp-Moshi-v1.1-base」と「LLM-jp-Moshi-v1.1-topic-prompted」の2モデルをHugging Faceで",
-   "source": "PC Watch",
-   "lang": "ja",
-   "category": "model",
-   "published": "2026-12-25T06:21:00+09:00",
-   "score": {
-    "note": 80,
-    "x": 81,
-    "youtube": 77,
-    "brain": 60,
-    "monetize": 62,
-    "beginner": 66
-   },
-   "stars": {
-    "importance": 4,
-    "beginner": 3,
-    "monetize": 3,
-    "buzz": 4
-   }
-  },
-  {
-   "id": "96ae01ad0a3e",
-   "title": "ASUS、最大680Hz駆動の31.5型4K有機ELモニター「PG32UCDN」",
-   "link": "https://pc.watch.impress.co.jp/docs/news/2167879.html",
-   "summary": "ASUSは12月22日(台湾時間)、ゲーミングブランド「ROG」の有機ELモニター5製品をCES 2027に向けて発表した。31.5型4Kモデル「ROG Swift OLED PG32UCDN」と「ROG Strix OLED XG32UCDMG」のほか、26.5型QHDモデル3製品を用意する。日本国内では、PG32UCDNのみ2027年第1四半期の早い時期",
-   "source": "PC Watch",
-   "lang": "ja",
-   "category": "model",
-   "published": "2026-12-25T06:08:00+09:00",
-   "score": {
-    "note": 80,
-    "x": 81,
-    "youtube": 77,
+    "note": 76,
+    "x": 80,
+    "youtube": 80,
     "brain": 60,
     "monetize": 62,
     "beginner": 66
